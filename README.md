@@ -38,7 +38,7 @@ pip install matplotlib
 4. Run the application:
 
 ```bash
-python ship_analysis.py
+python app.py
 ```
 
 ## Usage
@@ -46,7 +46,7 @@ python ship_analysis.py
 ### Starting the Application
 
 ```bash
-python ship_analysis.py
+python app.py
 ```
 
 You'll be greeted with:
